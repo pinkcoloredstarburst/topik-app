@@ -1,0 +1,22 @@
+[
+{"id": 4, "ko": "가깝다", "en": "near, close", "pos": "adjective", "level": 1, "topic": "places", "ex": "우리 집은 학교에서 가까워요.", "exEn": "My home is close to the school.", "present": "가까워요", "past": "가까웠어요", "irregular": "ㅂ irregular"},
+{"id": 187, "ko": "듣다", "en": "to hear, to listen", "pos": "verb", "level": 1, "topic": "hobbies", "ex": "저는 매일 한국 음악을 들어요.", "exEn": "I listen to Korean music every day.", "present": "들어요", "past": "들었어요", "irregular": "ㄷ irregular"},
+{"id": 476, "ko": "예쁘다", "en": "pretty", "pos": "adjective", "level": 1, "topic": "describing", "ex": "이 꽃이 정말 예뻐요.", "exEn": "This flower is really pretty.", "present": "예뻐요", "past": "예뻤어요", "irregular": "으 drops"},
+{"id": 232, "ko": "모르다", "en": "to not know", "pos": "verb", "level": 1, "topic": "thinking", "ex": "저는 그 사람의 이름을 몰라요.", "exEn": "I don't know that person's name.", "present": "몰라요", "past": "몰랐어요", "irregular": "르 irregular"},
+{"id": 650, "ko": "춥다", "en": "cold (weather)", "pos": "adjective", "level": 1, "topic": "weather", "ex": "오늘은 어제보다 추워요.", "exEn": "Today is colder than yesterday.", "present": "추워요", "past": "추웠어요", "irregular": "ㅂ irregular"},
+{"id": 222, "ko": "먹다", "en": "to eat", "pos": "verb", "level": 1, "topic": "food", "ex": "아침에 빵을 먹었어요.", "exEn": "I ate bread in the morning.", "present": "먹어요", "past": "먹었어요"},
+{"id": 202, "ko": "마시다", "en": "to drink", "pos": "verb", "level": 1, "topic": "food", "ex": "저는 커피를 자주 마셔요.", "exEn": "I often drink coffee.", "present": "마셔요", "past": "마셨어요"},
+{"id": 50, "ko": "공부", "en": "study", "pos": "noun", "level": 1, "topic": "school", "ex": "한국어 공부가 재미있어요.", "exEn": "Studying Korean is fun.", "hanja": "工夫"},
+{"id": 713, "ko": "학교", "en": "school", "pos": "noun", "level": 1, "topic": "school", "ex": "동생은 버스로 학교에 가요.", "exEn": "My younger sibling goes to school by bus.", "hanja": "學校"},
+{"id": 655, "ko": "친구", "en": "friend", "pos": "noun", "level": 1, "topic": "people", "ex": "주말에 친구를 만날 거예요.", "exEn": "I'm going to meet a friend at the weekend.", "hanja": "親舊"},
+{"id": 368, "ko": "시간", "en": "time; hour", "pos": "noun", "level": 1, "topic": "time", "ex": "오늘은 시간이 없어요.", "exEn": "I don't have time today.", "hanja": "時間"},
+{"id": 114, "ko": "날씨", "en": "weather", "pos": "noun", "level": 1, "topic": "weather", "ex": "오늘 날씨가 아주 좋아요.", "exEn": "The weather is very good today."},
+{"id": 287, "ko": "병원", "en": "hospital, clinic", "pos": "noun", "level": 1, "topic": "health", "ex": "배가 아파서 병원에 갔어요.", "exEn": "I had a stomach ache, so I went to the doctor's.", "hanja": "病院"},
+{"id": 169, "ko": "도서관", "en": "library", "pos": "noun", "level": 1, "topic": "places", "ex": "도서관에서 책을 빌렸어요.", "exEn": "I borrowed a book from the library.", "hanja": "圖書館"},
+{"id": 438, "ko": "어제", "en": "yesterday", "pos": "adverb, noun", "level": 1, "topic": "time", "ex": "어제 친구와 영화를 봤어요.", "exEn": "I watched a film with a friend yesterday."},
+{"id": 640, "ko": "천천히", "en": "slowly", "pos": "adverb", "level": 1, "topic": "communication", "ex": "조금 천천히 말해 주세요.", "exEn": "Please speak a little more slowly."},
+{"id": 217, "ko": "맛있다", "en": "delicious", "pos": "adjective", "level": 1, "topic": "food", "ex": "이 식당은 비빔밥이 맛있어요.", "exEn": "The bibimbap at this restaurant is delicious.", "present": "맛있어요", "past": "맛있었어요"},
+{"id": 313, "ko": "사과", "en": "apple", "pos": "noun", "level": 1, "topic": "food", "ex": "시장에서 사과를 다섯 개 샀어요.", "exEn": "I bought five apples at the market.", "hanja": "沙果"},
+{"id": 458, "ko": "여행", "en": "travel, trip", "pos": "noun", "level": 1, "topic": "travel", "ex": "여름에 제주도로 여행을 갈 거예요.", "exEn": "I'm going to travel to Jeju Island in the summer.", "hanja": "旅行"},
+{"id": 14, "ko": "가족", "en": "family", "pos": "noun", "level": 1, "topic": "people", "ex": "우리 가족은 모두 네 명이에요.", "exEn": "There are four people in my family.", "hanja": "家族"}
+]

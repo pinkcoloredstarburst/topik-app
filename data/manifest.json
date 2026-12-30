@@ -1,0 +1,11 @@
+{
+ "format": 1,
+ "license": "Words: NIKL level list (KOGL Type 1). Meanings: adapted from NIKL Basic Korean Dictionary, CC BY-SA 2.0 KR.",
+ "levels": {
+  "1": {
+   "file": "data/words-1.json",
+   "words": 20,
+   "official": 735
+  }
+ }
+}

@@ -1,17 +1,17 @@
 # Content status
 
-Finished content in the app / target. Updated 2026-12-30. **Nothing is built yet.**
-The official lists are downloaded, but a word counts only when it has a checked meaning, an example and all its fields.
+Finished content in the app / target. Updated 2026-12-30. Stage 2 has 20 test words.
+A word counts only when it has a checked meaning, an example and all its fields.
 
 | Level | Words | Grammar points |
 |---|---|---|
-| 1 | 0 / 735 | 0 / 45 |
+| 1 | 20 / 735 | 0 / 45 |
 | 2 | 0 / 1,100 | 0 / 45 |
 | 3 | 0 / 1,655 | 0 / 67 |
 | 4 | 0 / 2,200 | 0 / 67 |
 | 5 | 0 / 2,365 | 0 / 56 |
 | 6 | 0 / 2,580 | 0 / 56 |
-| **Total** | **0 / 10,635** | **0 / 336** |
+| **Total** | **20 / 10,635** | **0 / 336** |
 
 Practice questions: first target 10 per type, later 30.
 

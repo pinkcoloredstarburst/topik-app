@@ -202,7 +202,8 @@ The workbook is a list only. Every explanation, example and exercise will be wri
 ## 9. Technical findings
 
 - **Scriptable**: the documentation site did not open. Its [published type definitions](https://www.npmjs.com/package/@types/scriptable-ios) (1.7.9) confirm the three Lock Screen sizes (iOS 16+), widget parameters, reading values from a `scriptable:///run` link, web requests and file storage. An inline widget shows one text and one image.
-- **Opening Scriptable from an installed web app**: no source confirms it. Must be tested on the iPhone in stage 2.
+- **Opening Scriptable from an installed web app**: no source confirms it. Must be tested on the iPhone in stage 2. Search results of Scriptable's docs (Secondary) give the link form `scriptable:///run/Name` and a web version, `https://open.scriptable.app/run/Name`.
+- **Opening the installed web app from a widget**: a normal link may open Safari, which has separate storage. A `webapp://` link is reported to work by some users and not by others (Secondary). Tested in stage 2.
 - **Korean voice**: Apple forum posts report voices missing from the list on some iOS versions, and one report says silent mode mutes web audio (Secondary). Two different Korean speakers may not be available. Stage 2 tests this.
 - **Spaced repetition**: [ts-fsrs](https://www.npmjs.com/package/ts-fsrs) 6.0.1, MIT licence.
 - **Privacy**: a free GitHub Pages site and its repository are public. Your progress is not in them; it stays on the phone.

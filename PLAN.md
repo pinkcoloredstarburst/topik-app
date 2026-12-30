@@ -7,7 +7,7 @@ To continue in a new session, write **continue**. Claude reads this file first, 
 | Stage | Content | State |
 |---|---|---|
 | 1 | Research and plan | Done 2026-12-30 |
-| 2 | Small test: 20 words, audio, Save to widget, first widgets | **Next.** Needs GitHub access (below). Then STOP until confirmed on the iPhone |
+| 2 | Small test: 20 words, audio, Save to widget, first widgets | Built and tested in a phone-sized browser. **STOP: waiting for the user's iPhone test.** Do not start stage 3 before that |
 | 3 | All 1,835 level 1-2 words, quick check, Refresh / New, reviews, streak, exam plan, finished widgets | - |
 | 4 | Level 1-2 grammar (90), 10 questions per TOPIK I type, 1 mock test | - |
 | 5 | Level 3 words (1,655) and grammar (67), 10 per TOPIK II type, 1 mock test | - |
@@ -16,8 +16,14 @@ To continue in a new session, write **continue**. Claude reads this file first, 
 | 8 | Final check | - |
 
 ### Waiting for the user
-1. **GitHub access**: Claude can read this repository but not save to it. Connect at https://claude.ai/connect-github and install the Claude GitHub App on `topik-app`.
+1. **Turn on GitHub Pages** (Settings, Pages, branch `main`, folder `/ (root)`), then test on the iPhone and send the test report. Site: https://pinkcoloredstarburst.github.io/topik-app/
 2. **Test centre**: ask King Sejong Institute Novi Sad (+381 600 913 018) if it holds round 111 on April 11, and its registration dates. Does not block building.
+
+### Questions the iPhone test answers
+- Does Save to widget open Scriptable from the installed app? Fallbacks already built in: the open.scriptable.app web link, and Copy code + "Paste code from the app" in the script menu.
+- Does the Korean voice play, and is there more than one?
+- Does tapping a widget open the installed app or Safari? The script menu has a second method (`webapp://`, unofficial).
+- Do the Lock Screen widgets look right? They could only be simulated here.
 
 ## Decisions
 
@@ -35,7 +41,7 @@ To continue in a new session, write **continue**. Claude reads this file first, 
 - A day is the phone's local calendar date when the 20-minute goal is finished. A date counts once.
 - Missed days = today - last completed date - 1. Freezes cover missed days, one each. If there are not enough, the streak is 0.
 - A freeze is earned at every 7 days of streak, at most 2 held.
-- Travel: moving the clock back never removes a day. If a flight skips a calendar date but under 36 real hours have passed since the last completed session, no day is missed.
+- Travel: moving the clock back never removes a day. After moving 3 or more time zones east, one skipped date is forgiven. Summer time forgives nothing.
 - Test cases: missed 1, 2 and 3 days with 0, 1 and 2 freezes, midnight, summer time, date line both ways, app and widget giving identical results.
 
 ## Honest study estimate
@@ -62,6 +68,9 @@ So all TOPIK I vocabulary is realistic. All level 3 vocabulary is not, even at 4
 
 ## Files
 
+- App: `index.html`, `css/`, `js/`, `data/`, `sw.js` (offline). Widgets: `TopikWidget.js`. App name: Gam (감, persimmon; also a feel for something).
+- **After any change:** `node tools/stamp.mjs`, then `node tests/check.mjs` and `node tests/browser.cjs`.
+- The live site is the `main` branch.
 - `sources/`: official lists as plain text. `tools/extract_level_lists.py` makes them and `tools/check_sources.py` checks them.
 - The full dictionary (84 MB) is not stored. Download: "사전 전체 내려받기" at krdict.korean.go.kr.
 - The topik.go.kr and krdict sites often drop connections. Set the cookie `timezone=Asia/Seoul` for TOPIK and retry a few times, slowly.
